@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/39j6-g_dvq0-8.css","style"]
+:HL["/_next/static/chunks/38z-vtryal94z.css","style"]
 :HL["/_next/static/chunks/0uyvp_t8udw_r.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"hanif-putra-kusuma","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"people","h":131136,"c":"$Q2"}]]
-0:{"b":"L1SuCuKh0Z8KD9qlw-UzN","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"1wuIrHKSj4rMp_9lKQJui","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
