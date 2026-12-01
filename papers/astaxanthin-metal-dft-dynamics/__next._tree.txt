@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/1v__8j78le7zi.css","style"]
+:HL["/_next/static/chunks/2ukghhm3boa-8.css","style"]
 :HL["/_next/static/chunks/0uyvp_t8udw_r.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"astaxanthin-metal-dft-dynamics","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"papers","h":131136,"c":"$Q2"}]]
-0:{"b":"HKviL5O1uYUQqgQOAUuAh","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"tt3l7rSDlqOVvnfZyqJps","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
