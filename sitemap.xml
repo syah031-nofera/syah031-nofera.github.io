@@ -626,6 +626,16 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://syah031-nofera.github.io/papers/ginger-in-aquaculture-feed</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://syah031-nofera.github.io/papers/zebrafish-spawning-timing</loc>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://syah031-nofera.github.io/research/molecular-architecture-biophysics</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
